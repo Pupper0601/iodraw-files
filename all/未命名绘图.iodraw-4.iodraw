@@ -7,8 +7,11 @@
         <mxCell id="EFHoVKPN6sna61nXPtJD-1" value="上位机目标角度" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-200" y="200" width="120" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="EFHoVKPN6sna61nXPtJD-2" value="位置环PID" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="20" y="210" width="120" height="60" as="geometry" />
+        <mxCell id="EFHoVKPN6sna61nXPtJD-2" value="位置环PID" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFHoVKPN6sna61nXPtJD-3" value="位置环PID" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="200" y="210" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
