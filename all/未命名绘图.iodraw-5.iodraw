@@ -11,7 +11,7 @@
           <mxGeometry x="120" y="120" width="230" height="280" as="geometry" />
         </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-3" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="510" y="200" width="120" height="160" as="geometry" />
+          <mxGeometry x="510" y="194" width="120" height="160" as="geometry" />
         </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-4" value="5V" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="130" y="220" width="30" height="30" as="geometry" />
@@ -68,13 +68,13 @@
           <mxGeometry x="-80" y="310" width="30" height="30" as="geometry" />
         </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-18" value="H" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
-          <mxGeometry x="520" y="235" width="30" height="30" as="geometry" />
+          <mxGeometry x="520" y="222" width="30" height="30" as="geometry" />
         </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-19" value="L" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
-          <mxGeometry x="520" y="265" width="30" height="30" as="geometry" />
+          <mxGeometry x="520" y="252" width="30" height="30" as="geometry" />
         </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-20" value="G" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
-          <mxGeometry x="520" y="295" width="30" height="30" as="geometry" />
+          <mxGeometry x="520" y="282" width="30" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
