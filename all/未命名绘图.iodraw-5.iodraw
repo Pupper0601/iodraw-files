@@ -4,9 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="MUorVID8CIdFHORMwRdt-1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" parent="1" vertex="1">
-          <mxGeometry x="-158.5" y="167.5" width="120" height="195" as="geometry" />
-        </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="120" y="120" width="230" height="280" as="geometry" />
         </mxCell>
@@ -60,23 +57,11 @@
         <mxCell id="MUorVID8CIdFHORMwRdt-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#F19C99;strokeWidth=3;" parent="1" source="MUorVID8CIdFHORMwRdt-14" target="MUorVID8CIdFHORMwRdt-4" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="MUorVID8CIdFHORMwRdt-14" value="5V" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="1" vertex="1">
-          <mxGeometry x="-80" y="220" width="30" height="30" as="geometry" />
-        </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;startArrow=blockThin;startFill=1;strokeColor=#97D077;strokeWidth=3;" parent="1" source="MUorVID8CIdFHORMwRdt-15" target="MUorVID8CIdFHORMwRdt-6" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="MUorVID8CIdFHORMwRdt-15" value="T" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="1" vertex="1">
-          <mxGeometry x="-80" y="252" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="MUorVID8CIdFHORMwRdt-16" value="R" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="1" vertex="1">
-          <mxGeometry x="-80" y="284" width="30" height="30" as="geometry" />
-        </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#FFFFFF;strokeWidth=3;" parent="1" source="MUorVID8CIdFHORMwRdt-17" target="MUorVID8CIdFHORMwRdt-7" edge="1">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="MUorVID8CIdFHORMwRdt-17" value="G" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="1" vertex="1">
-          <mxGeometry x="-80" y="310" width="30" height="30" as="geometry" />
         </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-18" value="H" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="1" vertex="1">
           <mxGeometry x="520" y="222" width="30" height="30" as="geometry" />
@@ -87,14 +72,32 @@
         <mxCell id="MUorVID8CIdFHORMwRdt-20" value="G" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="1" vertex="1">
           <mxGeometry x="520" y="282" width="30" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="wuzduME8ravq8WF4dv-o-2" value="串口转换模块" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
-          <mxGeometry x="-150" y="174" width="103" height="40" as="geometry" />
-        </mxCell>
         <mxCell id="wuzduME8ravq8WF4dv-o-3" value="CAN模块" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="518.5" y="177" width="103" height="40" as="geometry" />
         </mxCell>
         <mxCell id="wuzduME8ravq8WF4dv-o-4" value="被测模块" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="178.5" y="140" width="113" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="wuzduME8ravq8WF4dv-o-5" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="-158.5" y="167.5" width="120" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="MUorVID8CIdFHORMwRdt-1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" parent="wuzduME8ravq8WF4dv-o-5" vertex="1">
+          <mxGeometry width="120" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="MUorVID8CIdFHORMwRdt-14" value="5V" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="wuzduME8ravq8WF4dv-o-5" vertex="1">
+          <mxGeometry x="78.5" y="52.5" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MUorVID8CIdFHORMwRdt-15" value="T" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="wuzduME8ravq8WF4dv-o-5" vertex="1">
+          <mxGeometry x="78.5" y="84.5" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MUorVID8CIdFHORMwRdt-16" value="R" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="wuzduME8ravq8WF4dv-o-5" vertex="1">
+          <mxGeometry x="78.5" y="116.5" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MUorVID8CIdFHORMwRdt-17" value="G" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fontStyle=1;fillColor=#000033;fontColor=#FFFFFF;" parent="wuzduME8ravq8WF4dv-o-5" vertex="1">
+          <mxGeometry x="78.5" y="142.5" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="wuzduME8ravq8WF4dv-o-2" value="串口转换模块" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="wuzduME8ravq8WF4dv-o-5">
+          <mxGeometry x="8.5" y="6.5" width="103" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
