@@ -90,7 +90,7 @@
         <mxCell id="wuzduME8ravq8WF4dv-o-2" value="串口转换模块" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="-150" y="174" width="103" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="wuzduME8ravq8WF4dv-o-3" value="串口转换模块" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="wuzduME8ravq8WF4dv-o-3" value="CAN模块" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="518.5" y="177" width="103" height="40" as="geometry" />
         </mxCell>
       </root>
