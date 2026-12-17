@@ -37,6 +37,9 @@
         <mxCell id="MUorVID8CIdFHORMwRdt-12" value="TTL" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="130" y="210" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="MUorVID8CIdFHORMwRdt-13" value="CAN" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="192" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
