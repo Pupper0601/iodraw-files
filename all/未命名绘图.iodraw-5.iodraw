@@ -49,7 +49,7 @@
         <mxCell id="MUorVID8CIdFHORMwRdt-14" value="5V" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="-80" y="220" width="30" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="MUorVID8CIdFHORMwRdt-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="MUorVID8CIdFHORMwRdt-15" target="MUorVID8CIdFHORMwRdt-6">
+        <mxCell id="MUorVID8CIdFHORMwRdt-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="MUorVID8CIdFHORMwRdt-15" target="MUorVID8CIdFHORMwRdt-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="MUorVID8CIdFHORMwRdt-15" value="T" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
